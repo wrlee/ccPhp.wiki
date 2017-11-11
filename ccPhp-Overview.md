@@ -1,4 +1,3 @@
-# ccPhp Overview 
 Another PHP Framework. I was frustrated by the steep learning curve needed for most PHP frameworks. The goal is provide a thin, simple orchestration of app flow while avoiding reinvention of key components by leveraging existing outside components when they already exist (e.g., `Redbean`, `Smarty`, `LessCSS`, etc.). The goal is to get you up and building web apps as quickly as possible, only knowing PHP. You can build complexity in, as needed, but it shouldn't be needed from the get-go.
 
 ## Features
