@@ -2,7 +2,7 @@
 
 The following uses the `sample_simple`, provided, in the repository. (We'll cover the more realistic `sample_project` example, later). 
 
-If you haven't already, make sure you understand the simple concepts in [[ccPhp Overview|Overview]], first.
+If you haven't already, make sure you understand the simple concepts in [[ccPhp Overview]], first.
 
 ## Simple Template
 `sample_simple` demonstrates the bare essentials of a ccPhp-based application. 
