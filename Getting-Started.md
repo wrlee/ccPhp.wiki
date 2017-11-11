@@ -40,7 +40,7 @@ You can change the implementation of `MyPage::render()` to generate whatever con
 3. `ccApp` invokes `MyPage::render()` which generates output that is sent to the browser and displayed to the user. 
 4. `render()` returns true and processing is essentially over. 
 
-## Next
+## Next…
 You can try having `render()` return `false`, instead, to see what happens. 
 
 Still, this example is overly simplistic and doesn't do anything more than what you could have achieved with a single `.php` file without knowing anything about ccPhp. 
